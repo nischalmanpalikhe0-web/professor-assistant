@@ -1,0 +1,15 @@
+Question: BCD is __?
+Answer: Binary Coded Decimal
+
+Question: What is the extension type of the excel 2007 files?
+Answer: .xlsx
+
+Question: A normal CD- ROM usually can store up to _____data?
+Answer: 680 MB
+
+Question: Who is known as the founder of IBM Company?
+Answer: Thomas J. Watson
+
+Question: Name of 1st electronic computer?
+Answer: ENIAC
+
